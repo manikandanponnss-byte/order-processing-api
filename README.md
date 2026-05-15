@@ -608,3 +608,22 @@ curl -X GET http://localhost:4000/api/orders/<order_id>
 - Single-server deployment (uses in-process setTimeout for async payment processing)
 - Order expiry is checked on payment initiation, not via a scheduled cron job
 - Stock is deducted on order creation and restored on payment failure / cancellation
+
+## GitHub Repository
+
+GitHub Repo:
+https://github.com/manikandanponnss-byte/order-processing-api
+
+## Postman Collection
+
+The Postman collection is included in this repository.
+
+Collection File:
+`order-processing-api.postman_collection.json`
+
+Import this file into Postman to test all APIs including:
+- Products
+- Orders
+- Payments
+- Payment simulation scenarios
+- Error handling cases
